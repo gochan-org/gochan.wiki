@@ -1,1 +1,1 @@
-Welcome to the gochan wiki!
+Welcome to the gochan wiki! Most of the pages on this wiki are mirrored from markdown files in the main repo.
